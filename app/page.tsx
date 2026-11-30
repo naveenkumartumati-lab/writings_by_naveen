@@ -198,7 +198,7 @@ export default function HomePage() {
             <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-pink-500 p-[2px] shadow-lg shadow-pink-500/20 group-hover:scale-105 transition overflow-hidden shrink-0">
               <div className="w-full h-full bg-[#152036] rounded-[14px] overflow-hidden flex items-center justify-center">
                 <img
-                  src="/TN-logo.png"
+                  src="/TN-logo.png.jpeg"
                   alt="TN Logo"
                   className="w-full h-full object-cover scale-150"
                 />
