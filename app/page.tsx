@@ -179,7 +179,7 @@ export default function HomePage() {
     e.preventDefault();
   };
 
-  const categories = ['అన్నీ', 'కథ', 'ప్రేమ', 'జ్ఞాపకాలు', 'కవిత', 'జీవితం'];
+  const categories = ['అన్నీ', 'కథ', 'ప్రేమ', 'జ్ఞాపకాలు', 'నవెల్లా', 'జీవితం'];
   const filteredStories =
     selectedCategory === 'అన్నీ'
       ? stories
