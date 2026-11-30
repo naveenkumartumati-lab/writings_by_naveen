@@ -189,18 +189,20 @@ export default function HomePage() {
     <div className="min-h-screen flex flex-col font-[family-name:var(--font-telugu)]">
       {/* Header */}
       <header className="sticky top-0 z-30 backdrop-blur-md bg-slate-950/75 border-b border-blue-500/20">
-        <div className="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
+        <div className="max-w-4xl mx-auto px-4 py-3.5 flex items-center justify-between">
           <button
             onClick={() => setSelectedStory(null)}
             className="flex items-center gap-3 text-left group"
           >
-            {/* Custom TN Heart Logo */}
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-pink-500 p-[2px] shadow-lg shadow-pink-500/20 group-hover:scale-105 transition overflow-hidden">
-              <img
-                src="/TN.jpeg"
-                alt="TN Logo"
-                className="w-full h-full object-cover rounded-[10px]"
-              />
+            {/* Custom TN Heart Logo (Zoomed & Enlarged) */}
+            <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-pink-500 p-[2px] shadow-lg shadow-pink-500/20 group-hover:scale-105 transition overflow-hidden shrink-0">
+              <div className="w-full h-full rounded-[14px] overflow-hidden">
+                <img
+                  src="/TN.jpeg"
+                  alt="TN Logo"
+                  className="w-full h-full object-cover scale-150"
+                />
+              </div>
             </div>
             <div>
               <h1 className="font-[family-name:var(--font-english)] text-lg sm:text-xl font-bold tracking-tight bg-gradient-to-r from-white via-blue-100 to-pink-200 bg-clip-text text-transparent">
