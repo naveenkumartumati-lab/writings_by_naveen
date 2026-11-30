@@ -194,13 +194,13 @@ export default function HomePage() {
             onClick={() => setSelectedStory(null)}
             className="flex items-center gap-3 text-left group"
           >
-            {/* TN Monogram Logo */}
-            <div className="w-11 h-11 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-pink-500 p-[2px] shadow-lg shadow-pink-500/20 group-hover:scale-105 transition">
-              <div className="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center">
-                <span className="font-[family-name:var(--font-english)] font-extrabold text-lg bg-gradient-to-r from-blue-400 to-pink-400 bg-clip-text text-transparent">
-                  TN
-                </span>
-              </div>
+            {/* Custom TN Heart Logo */}
+            <div className="w-11 h-11 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-pink-500 p-[2px] shadow-lg shadow-pink-500/20 group-hover:scale-105 transition overflow-hidden">
+              <img
+                src="/TN.jpeg"
+                alt="TN Logo"
+                className="w-full h-full object-cover rounded-[10px]"
+              />
             </div>
             <div>
               <h1 className="font-[family-name:var(--font-english)] text-lg sm:text-xl font-bold tracking-tight bg-gradient-to-r from-white via-blue-100 to-pink-200 bg-clip-text text-transparent">
@@ -458,7 +458,7 @@ export default function HomePage() {
             <div className="mb-8 p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-blue-900/50 via-indigo-900/40 to-pink-900/40 border border-blue-400/20 shadow-xl">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-pink-500/15 border border-pink-500/30 text-pink-300 text-xs mb-3">
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>అక్షర ప్రపంచానికి స్వాగతం</span>
+                <span>నా రచనా ప్రపంచానికి స్వాగతం</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold text-white mb-2">
                 మనసును తాకే కథలు, మధురమైన జ్ఞాపకాలు
