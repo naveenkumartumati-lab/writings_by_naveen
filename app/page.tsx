@@ -557,17 +557,6 @@ export default function HomePage() {
 
                           <div className="flex items-center gap-4 text-sm text-slate-400">
                             <button
-                              onClick={() => handleLike(story)}
-                              className="flex items-center gap-1.5 hover:text-pink-400 transition"
-                            >
-                              <Heart
-                                className={`w-4 h-4 ${
-                                  likedIds.includes(story.id) ? 'fill-pink-500 text-pink-500' : ''
-                                }`}
-                              />
-                              <span>{story.likes_count || 0}</span>
-                            </button>
-                            <button
                               onClick={() => handleShare(story.title)}
                               className="hover:text-blue-400 transition"
                               title="షేర్ చేయండి"
