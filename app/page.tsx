@@ -556,10 +556,6 @@ export default function HomePage() {
                           </button>
 
                           <div className="flex items-center gap-4 text-sm text-slate-400">
-                            <span className="flex items-center gap-1 text-blue-300/80" title="చదివిన వారు">
-                              <Eye className="w-4 h-4" />
-                              <span>{story.views_count || 0}</span>
-                            </span>
                             <button
                               onClick={() => handleLike(story)}
                               className="flex items-center gap-1.5 hover:text-pink-400 transition"
