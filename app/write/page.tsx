@@ -120,7 +120,7 @@ export default function WriteStoryPage() {
                 <option value="కథ">కథ</option>
                 <option value="ప్రేమ">ప్రేమ</option>
                 <option value="జ్ఞాపకాలు">జ్ఞాపకాలు</option>
-                <option value="కవిత">కవిత</option>
+                <option value="నవెల్లా">నవెల్లా</option>
                 <option value="జీవితం">జీవితం</option>
               </select>
             </div>
